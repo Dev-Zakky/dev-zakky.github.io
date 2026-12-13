@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zakky Mahroof | Software Engineer</title>
+  <meta name="claude:search" content="A personal portfolio website for a software engineering intern and IT undergraduate. Visitors scroll through a dark, electric-blue page with a circular portrait, an about section, filterable skills, an experience timeline, projects, education, certifications and contact links. It resembles a developer portfolio or personal landing page.">
+  <meta name="description" content="Zakky Mahroof: Software Engineer Intern at Vyrian, Inc. and BIT undergraduate at the University of Moratuwa, Sri Lanka.">
+  <meta property="og:title" content="Zakky Mahroof | Software Engineer">
+  <meta property="og:description" content="Software Engineer Intern and IT undergraduate at the University of Moratuwa.">
+  <meta property="og:image" content="assets/zakky.webp">
+  <meta name="theme-color" content="#060914">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- All the text on this page comes from data.js. Edit that file, not this one. -->
+  <div id="loader" aria-hidden="true"><b id="loaderText">zakky.</b></div>
+  <div id="cur"></div><div id="curR"></div>
+  <div id="glow"></div><div id="bar"></div>
+
+  <nav><div class="wrap">
+    <a class="logo" href="#top" id="logo">zakky<b>.</b></a>
+    <div class="links" id="navLinks"></div>
+  </div></nav>
+
+  <header id="top">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="wrap hero">
+      <div>
+        <span class="status" id="status"><i></i><span></span></span>
+        <h1 id="heroName"></h1>
+        <div class="typed" aria-live="polite">I'm a <em id="typed"></em><span class="caret"></span></div>
+        <p id="intro"></p>
+        <div class="btns" id="heroBtns"></div>
+      </div>
+      <div class="photo">
+        <div class="halo"></div>
+        <div class="orbit" id="orbit"></div>
+        <div class="ring"></div>
+        <img id="photo" alt="" width="720" height="720">
+        <div id="chips"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marq" id="marquee" aria-hidden="true"><div id="marq"></div></div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="reveal">
+        <div class="kick">About me</div>
+        <h2 id="aboutTitle"></h2>
+        <div id="aboutText" style="margin-top:24px"></div>
+      </div>
+      <div class="stats reveal" id="stats"></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kick">Skills</div>
+        <h2>My toolkit</h2>
+        <p class="lead" id="skillsIntro" style="margin-top:16px"></p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter skills" id="filters"></div>
+      <div class="skills" id="skillGrid"></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kick">Experience</div>
+        <h2>Where I've worked</h2>
+      </div>
+      <div class="tl"><div id="tlFill"></div><div id="jobs"></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kick">Projects</div>
+        <h2>Things I've built</h2>
+        <p class="lead" id="projectsIntro" style="margin-top:16px"></p>
+      </div>
+      <div class="projects" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="kick">Education</div>
+        <h2>Learning, always</h2>
+      </div>
+      <div class="edu">
+        <div class="reveal" id="schools"></div>
+        <div class="certs reveal" id="certBox">
+          <h3>Certifications</h3>
+          <div id="certs"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap reveal">
+      <div class="kick">Contact</div>
+      <h2 id="contactTitle"></h2>
+      <p class="lead" id="contactText"></p>
+      <div class="mail"><span id="emailText"></span><button class="btn pri" id="copy" type="button">Copy email</button></div>
+      <div class="socials" id="socials"></div>
+    </div>
+  </section>
+
+  <footer><div class="wrap"><span id="footer"></span><a href="#top">Back to top ↑</a></div></footer>
+  <div id="toast" role="status"></div>
+
+  <script src="data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
